@@ -175,6 +175,6 @@ currently_learning:
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=100&section=footer" alt="Footer Banner" width="100%" />
 
-  <p><i>⭐️ "Code is like humor. When you have to explain it, it’s bad." — Cory House</i></p>
+  
 
 </div>
