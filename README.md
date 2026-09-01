@@ -50,7 +50,6 @@ currently_learning:
   - Advanced Deep Learning architectures
   - Scalable Distributed Systems
   - Web3 & Decentralized Applications (DApps)
-fun_fact: "Turning caffeine and ideas into elegant code & intelligent models! ☕✨"
 ```
 
 - 🎓 **Undergraduate Student** pursuing B.Tech at **NSUT Delhi** (Netaji Subhas University of Technology).
